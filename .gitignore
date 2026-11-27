@@ -1,0 +1,48 @@
+# Dependencies & build output
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Editor & OS files
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Raw GIS source files (keep only lightweight web-ready GeoJSON/TopoJSON < 5 MB in public/data/)
+raw-data/
+*.shp
+*.shx
+*.dbf
+*.prj
+*.cpg
+*.sbn
+*.sbx
+*.qix
+*.gpkg
+*.gpkg-shm
+*.gpkg-wal
+*.gdb/
+*.gdb
+*.tif
+*.tiff
+*.tfw
+*.ovr
