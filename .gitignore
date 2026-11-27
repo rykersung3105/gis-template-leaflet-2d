@@ -46,3 +46,8 @@ raw-data/
 *.tiff
 *.tfw
 *.ovr
+*.pmtiles
+*.mbtiles
+*.parquet
+*.geoparquet
+dist-data/
